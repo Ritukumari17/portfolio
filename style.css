@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: #eaeaea;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 35px;
+    position: sticky;
+    top: 0;
+    background: rgba(20, 20, 20, 0.7);
+    backdrop-filter: blur(12px);
+    z-index: 100;
+    align-items: center;
+}
+
+.logo {
+    color: #8b5cf6;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #eaeaea;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+/* Mobile Menu */
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 60%;
+        background: #161616;
+        flex-direction: column;
+        text-align: left;
+        padding: 20px;
+        display: none;
+    }
+
+    .nav-links.show {
+        display: block;
+    }
+
+    .nav-links li {
+        padding: 10px 0;
+    }
+}
+
+/* HERO */
+.hero {
+    height: 45vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    text-align: center;
+}
+
+.hero-content span {
+    color: #a78bfa;
+}
+
+.hero-content p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+/* LAYOUT */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+h2 {
+    font-size: 26px;
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+/* CARDS */
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border: 1px solid #2a2a2a;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #a78bfa;
+}
+
+/* SKILLS */
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-box span {
+    background: #6d28d9;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* LIST */
+ul li {
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #a78bfa;
+    margin-top: 40px;
+}
